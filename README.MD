@@ -4,7 +4,7 @@ A simple tool written in Python to edit car `info` files in Gran Turismo 5 and G
 
 ##  Requirements
 
-* You **must have** unpacked files for GT5 or GT6 stored somewhere in a folder for this to work.
+ You **must have** unpacked files for GT5 or GT6 stored somewhere in a folder for this to work.
 
 ##  Usage
 
@@ -23,7 +23,7 @@ A simple tool written in Python to edit car `info` files in Gran Turismo 5 and G
 
 
 ## Credits
-Special thanks to Nenkai, Plunke/SockyNoob  for the reverse engineering work on the `CAR5` structures and the creation of the binary template. 
+Special thanks to Nenkai and Plunke/SockyNoob for the reverse engineering work on the `CAR5` structures and the creation of the binary template. 
 
 ## License
 
