@@ -30,7 +30,7 @@ def process_gt5_file_signature(filepath, out_filepath, y_mult, z_mult):
         cam_offset = struct.unpack('>I', cam_offset_bytes)[0]
         
         
-        # 
+        
         chase_cam_base = cam_offset + 0x20
         y_address = chase_cam_base + 0x04
         z_address = chase_cam_base + 0x08
