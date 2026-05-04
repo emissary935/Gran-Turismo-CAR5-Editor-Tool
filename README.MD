@@ -39,6 +39,7 @@ With these values, the chase camera will look like this, which is a bit lower an
 
 ## Credits
 Special thanks to Nenkai and Plunke/SockyNoob for the reverse engineering work on the `CAR5` structures and the creation of the binary template. 
+
 Special thanks to TheAdmiester for testing this tool and providing screenshots.
 
 ## License
